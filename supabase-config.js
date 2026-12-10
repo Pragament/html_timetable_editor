@@ -12,6 +12,11 @@ window.SCHOOLS = {
         name: 'DPSS',
         url: 'https://lntvobybgpnsixyxigku.supabase.co',
         key: 'sb_publishable_2Z_SZDYa5ohZ_KKIskcXSQ_ZfppUo4r'
+    },
+    'PVN': {
+        name: 'PVN',
+        url: 'https://kvwjpzowmqhwlehrbxwx.supabase.co',
+        key: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imt2d2pwem93bXFod2xlaHJieHd4Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODU5MDgxMzAsImV4cCI6MjEwMTQ4NDEzMH0.k26mTp7V8Hk6pVw1Nn2uhqZcsCUbufgs8EgiyOJ4pWo'
     }
     // 'ABC': { name: 'ABC Public School', url: 'https://xxxx.supabase.co', key: 'sb_publishable_...' },
 };
